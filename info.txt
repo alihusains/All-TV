@@ -1,0 +1,18 @@
+Ali Husain Sorathiya
+Senior Software Engineer / Engineering Lead
+Webook.com (ticketing platform)
+
+Webook Case Study:
+- Saudi Arabia's premier event platform.
+- Engineering challenges: Scalability, Flash traffic, Inventory management.
+- UX Collaboration: Usability improvements, Seat selection UI, Price consistency.
+
+Slide 1: Title
+Slide 2: About Me
+Slide 3: Webook Overview
+Slide 4: Flash Traffic & Concurrency
+Slide 5: Inventory & Distributed Locking
+Slide 6: Microservices Architecture
+Slide 7: Collaboration with UX (UXBERT findings)
+Slide 8: Impact & Achievements
+Slide 9: Thank You
